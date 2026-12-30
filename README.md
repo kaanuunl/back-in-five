@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://kaanuunl.github.io/back-in-five/">
-    <img src="media/cover.jpg" width="100%" alt="Back in Five: a small fishing boat with painted eyes loses its roof, its windows and one crew member while a shark watches. Coming soon." />
+    <img src="media/cover.jpg" width="100%" alt="Back in Five: a small fishing boat with painted eyes loses its roof, its windows and one crew member while a shark watches." />
   </a>
 </p>
 
@@ -16,8 +16,12 @@
 </p>
 
 <p align="center">
-  <sub>In development for Windows and macOS, planned for Steam.</sub>
+  <a href="https://github.com/kaanuunl/back-in-five/releases/download/v0.13.0-beta/Back-in-Five-0.13.0-beta-Windows.zip"><img src="https://img.shields.io/badge/Download_for_Windows-398_MB-1f8a87?style=for-the-badge" alt="Download the beta for Windows, 398 MB" /></a>
+  <a href="https://github.com/kaanuunl/back-in-five/releases/download/v0.13.0-beta/Back-in-Five-0.13.0-beta-macOS.zip"><img src="https://img.shields.io/badge/Download_for_macOS-420_MB-ff9226?style=for-the-badge" alt="Download the beta for macOS, 420 MB" /></a>
 </p>
+
+> [!IMPORTANT]
+> **This is a beta (0.13.0).** The game is still in development. Expect bugs, unfinished bits and changes, and an update may not keep your old saves. The full game is planned for Steam.
 
 ## A normal day at sea
 
@@ -45,6 +49,16 @@ The town across the sea has caught it too, and you have the only medicine. You a
   <img src="media/grill.jpg" width="49%" alt="Two crew mates in a flower shirt and a horned helmet at golden hour" />
 </p>
 
+## Play the beta
+
+1. Download the zip for [Windows](https://github.com/kaanuunl/back-in-five/releases/download/v0.13.0-beta/Back-in-Five-0.13.0-beta-Windows.zip) or [macOS](https://github.com/kaanuunl/back-in-five/releases/download/v0.13.0-beta/Back-in-Five-0.13.0-beta-macOS.zip) and unzip all of it.
+2. Open **Back in Five**. The beta isn't signed yet, so your computer will warn you the first time:
+   - **Windows:** choose **More info**, then **Run anyway**.
+   - **macOS:** close the warning, open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**.
+3. To play with friends, keep Steam open and invite them from inside a voyage. Your friends should have the game open before they accept, and everyone needs the same version.
+
+Something broke? [Tell us what happened](https://github.com/kaanuunl/back-in-five/issues), with your system and what you were doing at the time.
+
 ## Good to know
 
 | | |
@@ -52,16 +66,16 @@ The town across the sea has caught it too, and you have the only medicine. You a
 | **Players** | 1 to 6. Alone is hard, but it can be done. |
 | **Online** | Invite your Steam friends while you play. |
 | **Languages** | Menus in 18 languages. The crew speaks none of them. |
-| **Platforms** | Windows and macOS |
+| **Status** | Beta, in development |
+| **Windows** | Windows 10 or 11, 64-bit |
+| **macOS** | macOS 13 or newer |
 | **Engine** | Godot |
 | **Studio** | Palm Gameworks |
 
-## Want to know when it's out?
+## Want to know about updates?
 
-Press **Watch → Custom → Releases** at the top of this page and GitHub will tell you. A star helps other people find the boat.
-
-Got a question or a boat name? [Open an issue](https://github.com/kaanuunl/back-in-five/issues).
+Press **Watch → Custom → Releases** at the top of this page and GitHub will tell you about every new version. A star helps other people find the boat.
 
 ---
 
-<sub>This is the game's home page, so there is no source code or download here. © 2026 Palm Gameworks. All rights reserved. You're welcome to share the pictures and the trailer when you talk about the game.</sub>
+<sub>This is the game's home page. The source code is not public. © 2026 Palm Gameworks. All rights reserved. Please link here instead of re-uploading the game. You're welcome to stream it and to share the pictures and the trailer.</sub>

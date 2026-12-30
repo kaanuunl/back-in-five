@@ -29,7 +29,7 @@ a:focus-visible, video:focus-visible { outline: 3px solid var(--orange); outline
 main { max-width: 1120px; margin: auto; padding: 0 20px }
 .lead { text-align: center; padding: 56px 0 48px }
 h1 { font-size: clamp(2rem, 5.2vw, 3.4rem); line-height: 1.12; text-wrap: balance }
-.lead p { max-width: 36em; margin: 16px auto 0 }
+.lead p { max-width: 38em; margin: 16px auto 0 }
 video { border-radius: 14px; background: #000; aspect-ratio: 16 / 9 }
 h2 { font-size: clamp(1.6rem, 3.6vw, 2.3rem); line-height: 1.2; margin: 80px 0 24px; text-wrap: balance }
 .clips { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px }
@@ -40,18 +40,22 @@ figcaption { margin-top: 10px; text-align: center }
 .stills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 56px }
 .out { text-align: center; padding: 72px 0 80px }
 .out h2 { margin: 0 0 12px }
-.out a.b { display: inline-block; margin-top: 24px; padding: 14px 30px; border-radius: 12px; background: var(--orange); color: var(--deep); font-weight: 700; text-decoration: none }
-.out a.b:hover { background: #ffa94f }
+a.b { display: inline-block; margin: 24px 6px 0; padding: 14px 30px; border-radius: 12px; background: var(--orange); color: var(--deep); font-weight: 700; text-decoration: none }
+a.b:hover { background: #ffa94f }
+.lead .get { margin-top: 8px; max-width: none }
+.lead .note { margin-top: 20px; font-size: 1.05rem }
 footer { background: var(--deep); text-align: center; padding: 28px 20px; font-size: 1rem }
 @media (max-width: 680px) { .clips, .story { grid-template-columns: 1fr } .stills { grid-template-columns: 1fr 1fr } .lead { padding: 36px 0 } h2 { margin-top: 60px } }
 </style>
 </head>
 <body>
-<img class="cover" src="media/cover.jpg" width="1920" height="1080" alt="Back in Five, coming soon. A small fishing boat with painted eyes loses its roof, its windows and one crew member while a shark watches.">
+<img class="cover" src="media/cover.jpg" width="1920" height="1080" alt="Back in Five. A small fishing boat with painted eyes loses its roof, its windows and one crew member while a shark watches.">
 <main>
   <section class="lead">
     <h1>Six glass vials, one sick town, one leaky old boat.</h1>
     <p>A first-person co-op comedy for one to six friends. Carry the last medicine out of quarantine, and try not to break it, drink it or drop it in the sea.</p>
+    <p class="get"><a class="b" href="https://github.com/kaanuunl/back-in-five/releases/download/v0.13.0-beta/Back-in-Five-0.13.0-beta-Windows.zip">Download for Windows</a> <a class="b" href="https://github.com/kaanuunl/back-in-five/releases/download/v0.13.0-beta/Back-in-Five-0.13.0-beta-macOS.zip">Download for macOS</a></p>
+    <p class="note">Beta 0.13.0, still in development. Expect bugs and changes. <a href="https://github.com/kaanuunl/back-in-five#play-the-beta">How to open it the first time</a></p>
   </section>
 
   <video id="trailer" controls playsinline preload="metadata" poster="media/crew.jpg" src="media/trailer.mp4" aria-label="Back in Five trailer, 54 seconds"></video>
@@ -82,9 +86,9 @@ footer { background: var(--deep); text-align: center; padding: 28px 20px; font-s
   </div>
 
   <section class="out">
-    <h2>Coming soon</h2>
-    <p>In development for Windows and macOS, planned for Steam.</p>
-    <a class="b" href="https://github.com/kaanuunl/back-in-five">Follow on GitHub</a>
+    <h2>This is a beta</h2>
+    <p>The game is still in development for Windows and macOS. The full version is planned for Steam.</p>
+    <a class="b" href="https://github.com/kaanuunl/back-in-five">Follow the updates on GitHub</a>
   </section>
 </main>
 <footer>© 2026 Palm Gameworks. All rights reserved.</footer>
