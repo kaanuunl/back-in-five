@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Back in Five</title>
+<meta name="description" content="Six glass vials, one sick town, one leaky old boat. A first-person co-op comedy for one to six friends.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Back in Five">
+<meta property="og:description" content="Six glass vials, one sick town, one leaky old boat. A co-op comedy for one to six friends.">
+<meta property="og:url" content="https://kaanuunl.github.io/back-in-five/">
+<meta property="og:image" content="https://kaanuunl.github.io/back-in-five/media/cover.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.png">
+<style>
+@font-face { font-family: Palm; src: url(media/PalmHand-Medium.ttf); font-weight: 400; font-display: swap }
+@font-face { font-family: Palm; src: url(media/PalmHand-Bold.ttf); font-weight: 700; font-display: swap }
+:root { --sea: #12363c; --deep: #0c272c; --teal: #1f8a87; --cream: #fbf1dc; --orange: #ff9226 }
+* { box-sizing: border-box; margin: 0 }
+html { scroll-behavior: smooth }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+body { background: var(--sea); color: var(--cream); font: 400 1.2rem/1.55 Palm, system-ui, sans-serif }
+img, video { display: block; width: 100%; height: auto }
+a { color: var(--orange) }
+a:focus-visible, video:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px }
+.cover { max-width: 1920px; max-height: 88vh; margin: auto; object-fit: cover; object-position: 50% 40% }
+main { max-width: 1120px; margin: auto; padding: 0 20px }
+.lead { text-align: center; padding: 56px 0 48px }
+h1 { font-size: clamp(2rem, 5.2vw, 3.4rem); line-height: 1.12; text-wrap: balance }
+.lead p { max-width: 36em; margin: 16px auto 0 }
+video { border-radius: 14px; background: #000; aspect-ratio: 16 / 9 }
+h2 { font-size: clamp(1.6rem, 3.6vw, 2.3rem); line-height: 1.2; margin: 80px 0 24px; text-wrap: balance }
+.clips { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px }
+.clips img, .stills img { border-radius: 12px }
+figcaption { margin-top: 10px; text-align: center }
+.story { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 48px }
+.story b { display: block; color: var(--orange); font-size: 1.35rem }
+.stills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 56px }
+.out { text-align: center; padding: 72px 0 80px }
+.out h2 { margin: 0 0 12px }
+.out a.b { display: inline-block; margin-top: 24px; padding: 14px 30px; border-radius: 12px; background: var(--orange); color: var(--deep); font-weight: 700; text-decoration: none }
+.out a.b:hover { background: #ffa94f }
+footer { background: var(--deep); text-align: center; padding: 28px 20px; font-size: 1rem }
+@media (max-width: 680px) { .clips, .story { grid-template-columns: 1fr } .stills { grid-template-columns: 1fr 1fr } .lead { padding: 36px 0 } h2 { margin-top: 60px } }
+</style>
+</head>
+<body>
+<img class="cover" src="media/cover.jpg" width="1920" height="1080" alt="Back in Five, coming soon. A small fishing boat with painted eyes loses its roof, its windows and one crew member while a shark watches.">
+<main>
+  <section class="lead">
+    <h1>Six glass vials, one sick town, one leaky old boat.</h1>
+    <p>A first-person co-op comedy for one to six friends. Carry the last medicine out of quarantine, and try not to break it, drink it or drop it in the sea.</p>
+  </section>
+
+  <video id="trailer" controls playsinline preload="metadata" poster="media/crew.jpg" src="media/trailer.mp4" aria-label="Back in Five trailer, 54 seconds"></video>
+
+  <h2>A normal day at sea</h2>
+  <div class="clips">
+    <figure><img loading="lazy" src="media/leak.gif" width="480" height="270" alt="Water shoots through a hole in the cabin wall"><figcaption>There is a hole. You have a hammer.</figcaption></figure>
+    <figure><img loading="lazy" src="media/fire.gif" width="480" height="270" alt="A crew mate on fire gets sprayed with an extinguisher"><figcaption>Finn is on fire. Finn is fine.</figcaption></figure>
+    <figure><img loading="lazy" src="media/rock.gif" width="480" height="270" alt="The boat drives into a rock and rolls over"><figcaption>Nobody saw the rock.</figcaption></figure>
+    <figure><img loading="lazy" src="media/boom.gif" width="480" height="270" alt="An empty ship with a skull flag explodes"><figcaption>An empty ship full of gunpowder.</figcaption></figure>
+  </div>
+
+  <h2>Somebody on the island coughed. Then everybody did.</h2>
+  <div class="story">
+    <p><b>Keep her afloat</b>One of you steers. The rest get the leaks, the fires, the tired engine and the weed round the propeller.</p>
+    <p><b>Mind the vials</b>One cures anybody on the spot, but then it never reaches the town. Somebody will want to discuss this afterwards.</p>
+    <p><b>Look after each other</b>If a friend passes out, pick them up and carry them. If a friend is in the way, pick them up and throw them.</p>
+    <p><b>Go ashore anyway</b>Villages, castles, ruins, beach tennis, and animals with grudges.</p>
+  </div>
+
+  <div class="stills">
+    <img loading="lazy" src="media/shark.jpg" width="1280" height="720" alt="Aiming a harpoon at a shark with its mouth wide open">
+    <img loading="lazy" src="media/throw.jpg" width="1280" height="720" alt="A crew mate flies upside down over the railing">
+    <img loading="lazy" src="media/storm.jpg" width="1280" height="720" alt="Falling towards the deck in a night storm">
+    <img loading="lazy" src="media/ram.jpg" width="1280" height="720" alt="A ram charges across a green island">
+    <img loading="lazy" src="media/crew.jpg" width="1280" height="720" alt="Three crew mates laughing on deck in a canyon">
+    <img loading="lazy" src="media/grill.jpg" width="1280" height="720" alt="Two crew mates on deck at golden hour">
+  </div>
+
+  <section class="out">
+    <h2>Coming soon</h2>
+    <p>In development for Windows and macOS, planned for Steam.</p>
+    <a class="b" href="https://github.com/kaanuunl/back-in-five">Follow on GitHub</a>
+  </section>
+</main>
+<footer>© 2026 Palm Gameworks. All rights reserved.</footer>
+</body>
+</html>
